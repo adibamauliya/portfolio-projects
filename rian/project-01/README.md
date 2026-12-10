@@ -9,8 +9,6 @@ This repository contains documentation and proof of my internship experience thr
 - **Program:** Magenta Internship Program
 - **Position:** General Internship – Planning & Architecture Department
 - **Period:** March 12, 2026 – June 30, 2026
-- **Certificate Number:** 00081/MAGENTA/8/7/26
-- **Final Grade:** B (Satisfactory)
 
 ## Internship Description
 This internship was part of the Magenta Internship Program at PERURI, assigned to the Planning & Architecture Department. It provided professional experience and opportunities to develop skills, gain workplace knowledge, and contribute to activities within the department.
@@ -25,17 +23,7 @@ The internship assessment covered the following competencies:
 - Self-development
 - Information technology utilization
 
-## Assessment
-- **Total Score:** 574
-- **Number of Components:** 7
-- **Average Score:** 82
-- **Final Grade:** B (Satisfactory)
 
-## Certificate
-The official internship certificate and assessment document are included in this repository as evidence of the internship experience.
-
-## Contributor
-- **Name:** Rian Hapsari
 
 ---
 
