@@ -1,147 +1,84 @@
+# Magang Generasi Bertalenta (MAGENTA) | Perum Peruri - Planning and Architecture Department
 
-# Internship Certificate – MAGENTA PERURI
+![Kategori](https://img.shields.io/badge/Kategori-Magang-blue)
+![Posisi](https://img.shields.io/badge/Posisi-Magang%20Umum%20Peruri-success)
+![Hasil](https://img.shields.io/badge/Hasil-A%20(Sangat%20Memuaskan)-brightgreen)
+![Nilai](https://img.shields.io/badge/Rata--Rata-94.3-lightgrey)
+![Periode](https://img.shields.io/badge/Periode-Mar%20--%20Sep%202026-lightgrey)
 
-## Overview
+## Ringkasan
 
-This repository contains documentation and official certification of my internship experience through the Magang Generasi Bertalenta (MAGENTA) Internship Program at Perum Percetakan Uang Republik Indonesia (PERURI).
+Dokumentasi pengalaman magang pada program **Magang Generasi Bertalenta (MAGENTA)** di **Perum Percetakan Uang Republik Indonesia (Peruri)**, pada posisi **Magang Umum Peruri - Planning and Architecture Department**. Program berlangsung selama sekitar 6,5 bulan dan diselesaikan dengan hasil akhir **A (Sangat Memuaskan)** dengan rata-rata nilai **94.3**.
 
-The internship provided an opportunity to gain professional experience, develop workplace competencies, understand organizational environments, and enhance knowledge related to professional practices within the Planning and Architecture Department.
+## Informasi Sertifikat
 
-This repository serves as a digital portfolio documenting my internship experience, achievements, and professional development throughout the program.
-
----
-
-## Internship Information
-
-| Information | Details |
+| Keterangan | Detail |
 |---|---|
-| Name | Azizah Syazwina Amir |
-| Institution | Perum Percetakan Uang Republik Indonesia (PERURI) |
+| Nama Penerima | Azizah Syazwina Amir |
 | Program | Magang Generasi Bertalenta (MAGENTA) |
-| Department | Planning and Architecture Department |
-| Position | Magang Umum Peruri (General Internship) |
-| Period | March 12, 2026 – September 30, 2026 |
-| Certificate Number | 00144/MAGENTA/27/10/26 |
-| Final Assessment | A (Very Satisfactory) |
-| Average Score | 94.3 |
+| Perusahaan | Perum Percetakan Uang Republik Indonesia (Peruri) |
+| Posisi | Magang Umum Peruri - Planning and Architecture Department |
+| Periode Magang | 12 Maret 2026 - 30 September 2026 |
+| Hasil Akhir | A (Sangat Memuaskan) |
+| Nomor Sertifikat | 00144/MAGENTA/27/10/26 |
+| Tanggal Terbit | 27 Oktober 2026, Jakarta |
+| Verifikasi | Melalui QR Code pada sertifikat |
+| Program Studi | S1 Sistem Informasi, Telkom University |
 
----
+## Deskripsi Kegiatan
 
-## Internship Description
+MAGENTA adalah program magang yang memberi kesempatan kepada mahasiswa untuk berkontribusi langsung di lingkungan profesional Peruri. Penempatan di **Planning and Architecture Department** memberikan pengalaman mengenal proses perencanaan dan arsitektur dalam organisasi, serta penerapan ilmu Sistem Informasi dalam konteks kerja nyata di perusahaan BUMN.
 
-The internship was part of the Magang Generasi Bertalenta (MAGENTA) Program organized at Perum Percetakan Uang Republik Indonesia (PERURI).
+## Peran dan Tanggung Jawab
 
-During this program, I was assigned to the Planning and Architecture Department, where I had the opportunity to gain insights into a professional working environment and understand the importance of planning, coordination, and organizational processes within a corporate environment.
+- Mendukung kegiatan operasional dan administratif di Planning and Architecture Department.
+- Membantu penyusunan, pengelolaan, dan perapian dokumen kerja departemen.
+- Berpartisipasi dalam kegiatan perencanaan dan analisis sesuai arahan pembimbing.
+- Berkoordinasi dengan pembimbing lapangan dan anggota tim lainnya.
+- Menyampaikan progres pekerjaan dan menyelesaikan tugas sesuai tenggat waktu.
+- Menerapkan pengetahuan Sistem Informasi dalam penyelesaian tugas harian.
 
-The internship also provided an opportunity to strengthen professional competencies, develop communication and collaboration skills, improve adaptability, and gain valuable workplace experience.
+## Hasil Penilaian
 
-Through this experience, I gained a better understanding of professional responsibilities, work ethics, and the importance of continuous learning and self-development.
+Penilaian dilakukan pada 7 komponen pengembangan oleh pihak Peruri.
 
----
+| No | Komponen | Nilai | Keterangan |
+|---|---|---|---|
+| 1 | Integritas | 100 | A |
+| 2 | Keahlian berdasarkan bidang ilmu | 95 | A |
+| 3 | Kerja sama dalam tim | 95 | A |
+| 4 | Ketepatan waktu dalam bekerja | 95 | A |
+| 5 | Komunikasi | 95 | A |
+| 6 | Pengembangan diri | 90 | A |
+| 7 | Penggunaan teknologi informasi | 90 | A |
+| | **Total Nilai Pengembangan** | **660** | |
+| | **Rata-Rata Nilai (660 / 7)** | **94.3** | **A (Sangat Memuaskan)** |
 
-## Internship Objectives
+## Kompetensi yang Dikembangkan
 
-The internship program aimed to provide professional exposure and opportunities for personal and professional development.
+- Integritas dan etika kerja profesional
+- Penerapan keahlian bidang Sistem Informasi di lingkungan industri
+- Kerja sama tim dan komunikasi di lingkungan perusahaan
+- Disiplin dan ketepatan waktu dalam bekerja
+- Pengembangan diri dan kemampuan belajar mandiri
+- Pemanfaatan teknologi informasi dalam pekerjaan sehari-hari
 
-The main objectives included:
+## Pencapaian
 
-- **Professional Development:** Gain practical experience and understand professional working environments.
-- **Knowledge Enhancement:** Develop knowledge and understanding related to workplace activities and organizational processes.
-- **Communication Skills:** Improve communication skills in professional situations.
-- **Team Collaboration:** Develop the ability to work effectively and collaborate with others.
-- **Workplace Adaptability:** Build adaptability, responsibility, and discipline in completing assigned responsibilities.
-- **Self-Development:** Enhance personal capabilities through continuous learning and professional experiences.
+- Menyelesaikan program MAGENTA di Peruri dari 12 Maret 2026 sampai 30 September 2026.
+- Memperoleh hasil akhir **A (Sangat Memuaskan)** dengan rata-rata nilai **94.3**.
+- Memperoleh nilai **100** pada komponen Integritas.
+- Memperoleh nilai **95** pada komponen Keahlian, Kerja Sama Tim, Ketepatan Waktu, dan Komunikasi.
+- Memperoleh sertifikat resmi yang dapat diverifikasi melalui QR Code.
 
----
+## Pembelajaran (Learning Outcomes)
 
-## Skills and Competencies
+- Memahami budaya kerja dan alur kerja di perusahaan BUMN.
+- Menyadari bahwa teori Sistem Informasi dapat diterapkan langsung pada kebutuhan nyata organisasi.
+- Meningkatkan kemampuan komunikasi profesional dengan pembimbing dan rekan kerja.
+- Melatih tanggung jawab, ketelitian, dan manajemen waktu dalam bekerja.
+- Mengembangkan sikap proaktif dan kemauan belajar hal baru di lingkungan profesional.
 
-The internship assessment covered seven key competencies evaluated throughout the program.
+## Dokumen Pendukung
 
-### 1. Integrity
-
-Demonstrating honesty, responsibility, professionalism, and ethical behavior in carrying out workplace responsibilities.
-
-### 2. Field-Related Expertise
-
-Applying relevant academic knowledge, skills, and capabilities to support professional activities and workplace requirements.
-
-### 3. Teamwork
-
-Demonstrating the ability to collaborate, coordinate, and contribute effectively within a professional team.
-
-### 4. Punctuality
-
-Maintaining discipline, managing time effectively, and demonstrating commitment to workplace schedules and responsibilities.
-
-### 5. Communication
-
-Developing effective communication skills when interacting, exchanging information, and coordinating with others.
-
-### 6. Self-Development
-
-Demonstrating willingness to learn, improve personal capabilities, adapt to new experiences, and develop professionally.
-
-### 7. Information Technology Utilization
-
-Demonstrating the ability to utilize information technology to support work activities and improve productivity.
-
----
-
-## Internship Assessment
-
-The following table presents the official evaluation results based on the MAGENTA internship assessment certificate issued by PERURI.
-
-| No. | Assessment Component | Score | Grade |
-|---|---|---:|:---:|
-| 1 | Integrity | 100 | A |
-| 2 | Field-Related Expertise | 95 | A |
-| 3 | Teamwork | 95 | A |
-| 4 | Punctuality | 95 | A |
-| 5 | Communication | 95 | A |
-| 6 | Self-Development | 90 | A |
-| 7 | Information Technology Utilization | 90 | A |
-| | **Total Score** | **660** | |
-| | **Number of Components** | **7** | |
-| | **Average Score** | **94.3** | **A** |
-
-### Assessment Summary
-
-Based on the official evaluation, I achieved an average score of **94.3**, receiving an **A (Very Satisfactory)** qualification.
-
-The assessment reflects the evaluation of seven competencies, including integrity, professional expertise, teamwork, punctuality, communication, self-development, and information technology utilization.
-
----
-
-## Learning Outcomes
-
-Throughout the internship program, several professional and personal development areas were emphasized:
-
-- Understanding professional workplace environments and organizational practices.
-- Strengthening responsibility, discipline, and professional integrity.
-- Improving interpersonal communication and teamwork capabilities.
-- Developing adaptability when facing different workplace situations.
-- Enhancing awareness of the importance of information technology in supporting organizational activities.
-- Building a foundation for continuous learning and future professional development.
-
----
-
-## Acknowledgement
-
-I would like to express my appreciation to Perum Percetakan Uang Republik Indonesia (PERURI) and the Magang Generasi Bertalenta (MAGENTA) Program for providing the opportunity to gain professional experience and develop valuable competencies throughout the internship period.
-
-This experience has contributed to my personal and professional growth and provided valuable insights for my future career development.
-
----
-
-## Conclusion
-
-The MAGENTA Internship Program at PERURI was a valuable professional learning experience that allowed me to develop workplace competencies, strengthen professional skills, and gain exposure to an organizational environment.
-
-With an overall assessment of **94.3 (A – Very Satisfactory)**, this internship represents an important achievement in my academic and professional journey.
-
-This repository serves as a digital record of my internship participation and official certification at PERUM PERURI.
-
----
-
-*Documentation of Internship Experience – Magang Generasi Bertalenta (MAGENTA) 2026.*
+- [Sertifikat dan Daftar Nilai MAGENTA Peruri (PDF)](./Sertifikat_MAGENTA_Peruri_2026.pdf)
