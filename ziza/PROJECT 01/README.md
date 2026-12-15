@@ -126,40 +126,6 @@ Throughout the internship program, several professional and personal development
 
 ---
 
-## Certificate Documentation
-
-The official internship certificate was issued by Perum Percetakan Uang Republik Indonesia (PERURI) as proof of successful participation in the Magenta Internship Program.
-
-### Certificate Details
-
-- **Certificate Number:** 00144/MAGENTA/27/10/26
-- **Issuing Institution:** Perum Percetakan Uang Republik Indonesia (PERURI)
-- **Issuance Date:** October 27, 2026
-- **Final Result:** A (Very Satisfactory)
-
-The certificate includes a QR code that can be used for certificate verification.
-
-### Official Certificate
-
-[View MAGENTA Internship Certificate (PDF)](./00144-MAGENTA-27-10-26.pdf)
-
----
-
-## Repository Structure
-
-The repository contains the following documentation:
-
-```text
-PROJECT 01/
-│
-├── README.md
-│
-└── 00144-MAGENTA-27-10-26.pdf
-    └── Official MAGENTA Internship Certificate
-```
-
----
-
 ## Acknowledgement
 
 I would like to express my appreciation to Perum Percetakan Uang Republik Indonesia (PERURI) and the Magang Generasi Bertalenta (MAGENTA) Program for providing the opportunity to gain professional experience and develop valuable competencies throughout the internship period.
